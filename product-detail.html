@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>???? - AquaPure</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="detail-styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=SF+Pro+Display:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- ??? -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="index.html" style="text-decoration: none; color: inherit;">
+                    <h1>AquaPure</h1>
+                </a>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html#products">??</a></li>
+                <li><a href="index.html#features">??</a></li>
+                <li><a href="index.html#support">??</a></li>
+                <li><a href="index.html#contact">????</a></li>
+            </ul>
+            <div class="nav-cart">
+                <span class="cart-icon"></span>
+                <span class="cart-count">0</span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ?????? -->
+    <main class="product-detail-main">
+        <div class="container">
+            <!-- ????? -->
+            <nav class="breadcrumb">
+                <a href="index.html">??</a>
+                <span>></span>
+                <a href="index.html#products">??</a>
+                <span>></span>
+                <span id="breadcrumbProductName">????</span>
+            </nav>
+
+            <!-- ?????? -->
+            <div class="product-detail-container">
+                <!-- ?????? -->
+                <div class="product-images">
+                    <div class="main-image">
+                        <div class="product-image-large" id="mainProductImage"></div>
+                    </div>
+                    <div class="thumbnail-images">
+                        <div class="thumbnail active" data-image="1"></div>
+                        <div class="thumbnail" data-image="2"></div>
+                        <div class="thumbnail" data-image="3"></div>
+                        <div class="thumbnail" data-image="4"></div>
+                    </div>
+                </div>
+
+                <!-- ?????? -->
+                <div class="product-info">
+                    <h1 class="product-title" id="productTitle">????</h1>
+                    <p class="product-subtitle" id="productSubtitle">?????</p>
+                    
+                    <div class="product-price-section">
+                        <span class="current-price" id="currentPrice">0</span>
+                        <span class="original-price" id="originalPrice">0</span>
+                        <span class="discount-badge" id="discountBadge">????</span>
+                    </div>
+
+                    <div class="product-description" id="productDescription">
+                        ????????????...
+                    </div>
+
+                    <!-- ???? -->
+                    <div class="product-specs">
+                        <h3>????</h3>
+                        <div class="specs-grid" id="productSpecs">
+                            <!-- ???????JavaScript???? -->
+                        </div>
+                    </div>
+
+                    <!-- ???? -->
+                    <div class="product-features">
+                        <h3>????</h3>
+                        <ul class="features-list" id="productFeaturesList">
+                            <!-- ???????JavaScript???? -->
+                        </ul>
+                    </div>
+
+                    <!-- ???? -->
+                    <div class="purchase-options">
+                        <div class="quantity-selector">
+                            <label>??:</label>
+                            <div class="quantity-controls">
+                                <button class="quantity-btn" id="decreaseQty">-</button>
+                                <input type="number" id="quantity" value="1" min="1" max="10">
+                                <button class="quantity-btn" id="increaseQty">+</button>
+                            </div>
+                        </div>
+
+                        <div class="action-buttons">
+                            <button class="btn-primary btn-large" id="addToCartBtn">
+                                <span class="btn-icon"></span>
+                                ?????
+                            </button>
+                            <button class="btn-secondary btn-large" id="buyNowBtn">
+                                <span class="btn-icon"></span>
+                                ????
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- ???? -->
+                    <div class="delivery-info">
+                        <div class="delivery-item">
+                            <span class="delivery-icon"></span>
+                            <div>
+                                <strong>????</strong>
+                                <p>????,3-5??????</p>
+                            </div>
+                        </div>
+                        <div class="delivery-item">
+                            <span class="delivery-icon"></span>
+                            <div>
+                                <strong>????</strong>
+                                <p>????????,????</p>
+                            </div>
+                        </div>
+                        <div class="delivery-item">
+                            <span class="delivery-icon"></span>
+                            <div>
+                                <strong>????</strong>
+                                <p>3???,??????</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ??????? -->
+            <div class="product-tabs">
+                <div class="tab-nav">
+                    <button class="tab-btn active" data-tab="description">????</button>
+                    <button class="tab-btn" data-tab="specifications">????</button>
+                    <button class="tab-btn" data-tab="reviews">????</button>
+                    <button class="tab-btn" data-tab="support">????</button>
+                </div>
+
+                <div class="tab-content">
+                    <div class="tab-panel active" id="description">
+                        <div class="detail-content">
+                            <h3>????</h3>
+                            <p id="detailedDescription">?????????????...</p>
+                            
+                            <h3>????</h3>
+                            <div class="feature-highlights" id="featureHighlights">
+                                <!-- ???????JavaScript???? -->
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="tab-panel" id="specifications">
+                        <div class="specs-table" id="specsTable">
+                            <!-- ?????????JavaScript???? -->
+                        </div>
+                    </div>
+
+                    <div class="tab-panel" id="reviews">
+                        <div class="reviews-section">
+                            <h3>????</h3>
+                            <div class="reviews-summary">
+                                <div class="rating-overview">
+                                    <div class="rating-score">4.8</div>
+                                    <div class="rating-stars"></div>
+                                    <div class="rating-count">?? 1,234 ???</div>
+                                </div>
+                            </div>
+                            <div class="reviews-list" id="reviewsList">
+                                <!-- ???????JavaScript???? -->
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="tab-panel" id="support">
+                        <div class="support-content">
+                            <h3>????</h3>
+                            <div class="support-items">
+                                <div class="support-item">
+                                    <h4>????</h4>
+                                    <p>????3???,???????????</p>
+                                </div>
+                                <div class="support-item">
+                                    <h4>????</h4>
+                                    <p>724????????,?????????</p>
+                                </div>
+                                <div class="support-item">
+                                    <h4>????</h4>
+                                    <p>????????????????</p>
+                                </div>
+                                <div class="support-item">
+                                    <h4>????</h4>
+                                    <p>??????,??????????</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ?????? -->
+            <div class="related-products">
+                <h2>??????</h2>
+                <div class="related-grid" id="relatedProducts">
+                    <!-- ???????JavaScript???? -->
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- ?????? -->
+    <div class="cart-sidebar" id="cartSidebar">
+        <div class="cart-header">
+            <h3>???</h3>
+            <button class="close-cart">&times;</button>
+        </div>
+        <div class="cart-items" id="cartItems">
+            <!-- ??????????? -->
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>??: <span id="cartTotal">0</span></span>
+            </div>
+            <button class="btn-checkout">????</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    <script src="detail-script.js"></script>
+</body>
+</html>

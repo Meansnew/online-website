@@ -1,0 +1,140 @@
+﻿<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AquaPure - 高端饮水机</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=SF+Pro+Display:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- 导航栏 -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h1>AquaPure</h1>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#products">产品</a></li>
+                <li><a href="#features">功能</a></li>
+                <li><a href="#support">支持</a></li>
+                <li><a href="#contact">联系我们</a></li>
+            </ul>
+            <div class="nav-cart">
+                <span class="cart-icon"></span>
+                <span class="cart-count">0</span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 英雄区域 -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">纯净水，重新定义</h1>
+            <p class="hero-subtitle">AquaPure Pro Max 系列饮水机，为您带来前所未有的纯净体验</p>
+            <div class="hero-buttons">
+                <button class="btn-primary">立即购买</button>
+                <button class="btn-secondary">了解更多</button>
+            </div>
+        </div>
+        <div class="hero-image">
+            <div class="product-showcase">
+                <div class="product-image"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 产品展示区域 -->
+    <section id="products" class="products-section">
+        <div class="container">
+            <h2 class="section-title">选择您的完美饮水机</h2>
+            <div class="products-grid" id="productsGrid">
+                <!-- 产品将通过JavaScript动态加载 -->
+            </div>
+        </div>
+    </section>
+
+    <!-- 功能特色区域 -->
+    <section id="features" class="features-section">
+        <div class="container">
+            <h2 class="section-title">为什么选择 AquaPure</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon"></div>
+                    <h3>7层过滤系统</h3>
+                    <p>采用先进的7层过滤技术，有效去除99.9%的有害物质</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"></div>
+                    <h3>智能温控</h3>
+                    <p>精确控制水温，满足不同饮品的完美温度需求</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"></div>
+                    <h3>节能环保</h3>
+                    <p>比传统饮水机节能60%，为地球环保贡献力量</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"></div>
+                    <h3>智能连接</h3>
+                    <p>通过手机APP远程控制，实时监控水质和滤芯状态</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>产品</h3>
+                    <ul>
+                        <li><a href="#products">AquaPure Pro</a></li>
+                        <li><a href="#products">AquaPure Max</a></li>
+                        <li><a href="#products">AquaPure Ultra</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>支持</h3>
+                    <ul>
+                        <li><a href="#support">使用指南</a></li>
+                        <li><a href="#support">保修服务</a></li>
+                        <li><a href="#support">常见问题</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>联系我们</h3>
+                    <ul>
+                        <li><a href="#contact">客服热线</a></li>
+                        <li><a href="#contact">在线客服</a></li>
+                        <li><a href="#contact">门店查询</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 AquaPure. 保留所有权利。</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- 购物车侧边栏 -->
+    <div class="cart-sidebar" id="cartSidebar">
+        <div class="cart-header">
+            <h3>购物车</h3>
+            <button class="close-cart">&times;</button>
+        </div>
+        <div class="cart-items" id="cartItems">
+            <!-- 购物车商品将在这里显示 -->
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>总计: <span id="cartTotal">0</span></span>
+            </div>
+            <button class="btn-checkout">立即结算</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
